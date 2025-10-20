@@ -114,6 +114,7 @@ O aplicativo possui dois perfis principais:
 3. **Configure o Firebase**
 Adicione o arquivo google-services.json (Android) ou GoogleService-Info.plist (iOS) conforme seu projeto no Firebase
 
+
 4. **Execute o app**
 ```bash
    flutter run
