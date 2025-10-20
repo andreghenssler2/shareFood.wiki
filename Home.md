@@ -107,7 +107,14 @@ O aplicativo possui dois perfis principais:
    cd sharefood
 
 2. **Instale as dependências**
-
 ```bash
-   git clone https://github.com/andreghenssler2/sharefood.git
-   cd sharefood
+   flutter pub get
+
+
+3. **Configure o Firebase**
+Adicione o arquivo google-services.json (Android) ou GoogleService-Info.plist (iOS) conforme seu projeto no Firebase
+
+4. **Execute o app**
+```bash
+   flutter run
+
