@@ -105,17 +105,54 @@ O aplicativo possui dois perfis principais:
    ```bash
    git clone https://github.com/andreghenssler2/sharefood.git
    cd sharefood
+   ```
 
 2. **Instale as dependências**
-```bash
+   ```bash
    flutter pub get
-
+   ```
 
 3. **Configure o Firebase**
-Adicione o arquivo google-services.json (Android) ou GoogleService-Info.plist (iOS) conforme seu projeto no Firebase
-
+   - Adicione o arquivo `google-services.json` (Android) ou `GoogleService-Info.plist` (iOS) conforme seu projeto no Firebase.
 
 4. **Execute o app**
-```bash
+   ```bash
    flutter run
+   ```
 
+---
+
+## 🤝 Contribuição
+
+Quer ajudar o projeto?  
+1. Faça um fork.  
+2. Crie uma branch:  
+   ```bash
+   git checkout -b minha-feature
+   ```
+3. Faça suas alterações e commit:  
+   ```bash
+   git commit -m "Adiciona nova funcionalidade"
+   ```
+4. Envie um Pull Request.
+
+---
+
+## 🏆 Equipe
+
+Projeto desenvolvido por estudantes e colaboradores do **ShareFood**, com o objetivo de promover solidariedade e sustentabilidade através da tecnologia.
+
+---
+
+## 📚 Resumo Geral (para Wiki)
+
+O **ShareFood** é um aplicativo desenvolvido em **Flutter** integrado ao **Firebase**, com o propósito de conectar doadores e ONGs para facilitar a doação de alimentos.  
+Ele oferece autenticação de usuários, cadastro de doações, histórico, filtros, e navegação intuitiva via menu lateral.  
+
+Com o ShareFood, buscamos unir tecnologia e empatia para combater o desperdício e a fome.
+
+---
+
+## 🔗 Repositório Oficial
+
+👉 [https://github.com/andreghenssler2/sharefood](https://github.com/andreghenssler2/sharefood)
