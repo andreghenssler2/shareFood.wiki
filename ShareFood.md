@@ -23,10 +23,10 @@ O **ShareFood** surge para:
 
 ## 🎯 Objetivos
 
-### 🎯 Objetivo Geral
+### Objetivo Geral
 Desenvolver um aplicativo mobile que conecte doadores (parceiros) e ONGs para o gerenciamento e controle de doações de alimentos.
 
-### 🎯 Objetivos Específicos
+### Objetivos Específicos
 - Criar um sistema de **cadastro e autenticação de usuários (ONGs e parceiros)**.  
 - Permitir o **registro de alimentos doados** com informações como nome, marca, validade e quantidade.  
 - Disponibilizar uma área onde as ONGs possam **visualizar, aceitar ou recusar doações**.  
@@ -93,13 +93,12 @@ O aplicativo possui dois perfis principais:
 - **Flutter** – Interface mobile moderna e responsiva.  
 - **Firebase Authentication** – Autenticação segura de usuários.  
 - **Firebase Firestore** – Armazenamento em nuvem em tempo real.  
-- **Firebase Storage** – Armazenamento de imagens (se houver).  
 - **Dart** – Linguagem principal de desenvolvimento.  
 
 ---
 
 ## Baixe o APP
-[[text](https://sharefoodfaccat.web.app/download.html)](https://sharefoodfaccat.web.app/download.html)
+[(https://sharefoodfaccat.web.app/download.html)](https://sharefoodfaccat.web.app/download.html)
 
 ## 🧑‍💻 Como Rodar o Projeto
 
@@ -121,24 +120,6 @@ O aplicativo possui dois perfis principais:
    ```bash
    flutter run
    ```
-
----
-
-## 🤝 Contribuição
-
-Quer ajudar o projeto?  
-1. Faça um fork.  
-2. Crie uma branch:  
-   ```bash
-   git checkout -b minha-feature
-   ```
-3. Faça suas alterações e commit:  
-   ```bash
-   git commit -m "Adiciona nova funcionalidade"
-   ```
-
-
-4. Envie um Pull Request.
 
 ---
 
