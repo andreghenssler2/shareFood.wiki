@@ -1,4 +1,3 @@
-# 🥫 ShareFood
 
 ## 📌 Problema
 
@@ -99,6 +98,9 @@ O aplicativo possui dois perfis principais:
 
 ---
 
+## Baixe o APP
+[[text](https://sharefoodfaccat.web.app/download.html)](https://sharefoodfaccat.web.app/download.html)
+
 ## 🧑‍💻 Como Rodar o Projeto
 
 1. **Clone o repositório**
@@ -134,6 +136,8 @@ Quer ajudar o projeto?
    ```bash
    git commit -m "Adiciona nova funcionalidade"
    ```
+
+
 4. Envie um Pull Request.
 
 ---
