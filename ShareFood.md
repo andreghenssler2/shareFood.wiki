@@ -98,7 +98,7 @@ O aplicativo possui dois perfis principais:
 ---
 
 ## Baixe o APP
-[(https://sharefoodfaccat.web.app/download.html)](https://sharefoodfaccat.web.app/download.html)
+![alt](https:/qrco.de/bgSrh1)
 
 ## 🧑‍💻 Como Rodar o Projeto
 
