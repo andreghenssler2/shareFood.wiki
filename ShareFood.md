@@ -98,7 +98,7 @@ O aplicativo possui dois perfis principais:
 ---
 
 ## Baixe o APP
-![QR]("C:\Users\andre\Downloads\qrCode.jpg")
+![QR](https://henssler.com.br/qrCode.jpg)
 
 ## 🧑‍💻 Como Rodar o Projeto
 
