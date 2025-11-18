@@ -98,7 +98,7 @@ O aplicativo possui dois perfis principais:
 ---
 
 ## Baixe o APP
-![alt](https:/qrco.de/bgSrh1)
+![QR]("C:\Users\andre\Downloads\qrCode.jpg")
 
 ## 🧑‍💻 Como Rodar o Projeto
 
