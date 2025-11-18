@@ -99,6 +99,7 @@ O aplicativo possui dois perfis principais:
 
 ## Baixe o APP
 ![QR](https://henssler.com.br/qrCode.jpg)
+<img src="https://henssler.com.br/qrCode.jpg" heigth='200px'>
 
 ## 🧑‍💻 Como Rodar o Projeto
 
