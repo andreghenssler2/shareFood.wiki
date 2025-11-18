@@ -98,7 +98,7 @@ O aplicativo possui dois perfis principais:
 ---
 
 ## Baixe o APP
-<p align="center">
+<p align="left">
   <img src="https://henssler.com.br/qrCode.jpg" width="150">
 </p>
 
