@@ -99,7 +99,7 @@ O aplicativo possui dois perfis principais:
 
 ## Baixe o APP
 <p align="left">
-  <img src="https://henssler.com.br/qrCode.jpg" width="150">
+  <img src="https://raw.githubusercontent.com/andreghenssler2/shareFood/refs/heads/main/assets/f8e4c570-f6b7-4bf7-bf66-27de31e286d0.jfif" width="150">
 </p>
 
 ## 🧑‍💻 Como Rodar o Projeto
