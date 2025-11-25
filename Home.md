@@ -127,12 +127,12 @@ O aplicativo possui dois perfis principais:
 
 ---
 
-## 🏆 Equipe
+## Equipe
 
 Projeto desenvolvido por estudantes da Faccat
 ---
 
-## 📚 Resumo Geral (para Wiki)
+## Resumo Geral (para Wiki)
 
 O **ShareFood** é um aplicativo desenvolvido em **Flutter** integrado ao **Firebase**, com o propósito de conectar doadores e ONGs para facilitar a doação de alimentos.  
 Ele oferece autenticação de usuários, cadastro de doações, histórico, filtros, e navegação intuitiva via menu lateral.  
