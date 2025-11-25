@@ -129,8 +129,7 @@ O aplicativo possui dois perfis principais:
 
 ## 🏆 Equipe
 
-Projeto desenvolvido por estudantes e colaboradores do **ShareFood**, com o objetivo de promover solidariedade e sustentabilidade através da tecnologia.
-
+Projeto desenvolvido por estudantes da Faccat
 ---
 
 ## 📚 Resumo Geral (para Wiki)
